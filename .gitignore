@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+export/out/
+.pytest_cache/
+.env
+*.sqlite
+*.log
+
+# --- SAIG delivery git hygiene baseline ---
+node_modules/
+.mypy_cache/
+.ruff_cache/
+build/
+.gradle/
+.kotlin/
+.env.*
+!.env.example
+!env.example
+.DS_Store
+*.db-wal
+*.db-shm
+.thumbs/
